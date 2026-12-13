@@ -1,6 +1,5 @@
 {
-  "name": "Slots & Daggers: Retro Crawl",
-  "description": "復古地城拉霸 Roguelike 遊戲：目押判定、三連擊 Jackpot 與輪盤構築戰鬥",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "轉輪地牢 Reel Dungeon - 拉霸地牢冒險",
+  "description": "原創拉霸構築 Roguelike：目押判定、三連大獎、符號構築與地牢戰鬥。",
+  "requestFramePermissions": []
 }

@@ -1056,7 +1056,7 @@ export default function App() {
         <div className="flex items-center gap-2">
           <span className="text-xl">🗡️</span>
           <h1 className="font-bold text-xs sm:text-sm tracking-wide text-neutral-100 flex items-center gap-1.5">
-            <span>SLOTS & DAGGERS</span>
+            <span>REEL DUNGEON</span>
             <span className="text-[10px] text-amber-400 font-mono hidden sm:inline-block">
               RETRO CRAWL
             </span>
@@ -1225,7 +1225,7 @@ export default function App() {
 
       {/* Footer info */}
       <footer className="text-center py-1 text-[10px] text-neutral-600 border-t border-neutral-900">
-        Slots & Daggers · 目押判定 · 三連大獎 · 輪盤構築 Roguelike
+        Reel Dungeon · 目押判定 · 三連大獎 · 輪盤構築 Roguelike
       </footer>
 
       {/* Modals */}
