@@ -1051,7 +1051,7 @@ export default function App() {
       )}
 
       {/* Top Bar Navigation */}
-      <header className="border-b border-neutral-800 bg-neutral-900/90 backdrop-blur px-3 sm:px-6 py-2 flex items-center justify-between sticky top-0 z-40">
+      <header className="border-b border-neutral-800 bg-neutral-900/90 backdrop-blur px-3 sm:px-6 py-2 flex flex-wrap gap-y-2 items-center justify-between sticky top-0 z-40">
         {/* Brand Zone */}
         <div className="flex items-center gap-2">
           <span className="text-xl">🗡️</span>
@@ -1081,7 +1081,7 @@ export default function App() {
         </div>
 
         {/* Action Controls */}
-        <div className="flex items-center gap-1.5 sm:gap-2">
+        <div className="flex flex-wrap justify-end items-center gap-1.5 sm:gap-2">
           <button
             type="button"
             onClick={() => setShowAchievements(true)}
